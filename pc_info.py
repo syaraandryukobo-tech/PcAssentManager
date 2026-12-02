@@ -2,6 +2,7 @@ from PySide6.QtWidgets import QDialog,QMessageBox,QTableWidgetItem,QAbstractItem
 from PySide6.QtCore import Qt
 from ui.frmPcInfo import Ui_Dialog
 from datetime import datetime
+from date_util import convert_date
 import openpyxl
 import os
 
@@ -206,7 +207,12 @@ class PcInfoForm(QDialog):
         manage_no = self.selected_manage_no
         serial_no = self.ui.txtSerialNo.text()
         start_date = self.ui.txtStartDate.text()
-        start_date_value = datetime.strptime(start_date, "%Y/%m/%d")
+        # start_date_value = datetime.strptime(start_date, "%Y/%m/%d")
+
+        start_date = self.ui.txtStartDate.text()
+
+        start_date_value = convert_date(start_date)
+
         remarks = self.ui.txtRemarks.toPlainText()
 
         print(manage_no)
@@ -232,6 +238,7 @@ class PcInfoForm(QDialog):
         if target_row is not None:
             ws.cell(row=target_row, column=13, value=serial_no)
             ws.cell(row=target_row, column=14, value=start_date_value)
+            ws.cell(row=target_row, column=14).number_format = "yyyy/m/d"
             ws.cell(row=target_row, column=15, value=remarks)
 
             QMessageBox.information(self,"成功","更新できました。")
