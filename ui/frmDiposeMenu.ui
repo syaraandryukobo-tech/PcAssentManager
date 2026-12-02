@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>520</width>
+    <height>360</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>520</width>
+    <height>360</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>520</width>
+    <height>360</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+    background-color: #FFFDF2 ;      /* 淡い黄色 */
+}</string>
+  </property>
+  <widget class="QLabel" name="label_8">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>30</y>
+     <width>381</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>24</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: #003366;
+font-size: 24pt;
+font-weight: bold;</string>
+   </property>
+   <property name="text">
+    <string>廃棄</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnDisposeMoveMenu">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>110</y>
+     <width>300</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>14</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton#btnDisposeMoveMenu {
+    background-color: #F2F2F2;
+    color: #000000;
+    border: 1px solid #C8C8C8;
+    border-radius: 0px;
+    padding: 4px 12px;
+}
+
+QPushButton#btnDisposeMoveMenu:hover {
+    background-color: #E6E6E6;
+    border: 1px solid #BFBFBF;
+}
+
+QPushButton#btnDisposeMoveMenu:pressed {
+    background-color: #D9D9D9;
+    border: 1px solid #B3B3B3;
+}</string>
+   </property>
+   <property name="text">
+    <string>廃棄履歴へ移動</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnClose">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>290</y>
+     <width>140</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>16</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #E0E0E0;      /* 背景より少し濃いグレー */
+    color: #000000;                 /* 黒字 */
+    border: 1px solid #B8B8B8;      /* 薄いグレーの枠線 */
+    border-radius: 0px;             /* 角丸なし */
+}
+
+QPushButton:hover {
+    background-color: #D0D0D0;      /* ホバー：少し濃いグレー */
+    color: #000000;                 /* 黒字のまま */
+}
+
+QPushButton:pressed {
+    background-color: #C0C0C0;      /* 押下：さらに濃いグレー */
+    color: #000000;                 /* 黒字のまま */
+}
+</string>
+   </property>
+   <property name="text">
+    <string>閉じる</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnDisposeHistory">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>180</y>
+     <width>300</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>14</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton#btnDisposeHistory {
+    background-color: #F2F2F2;
+    color: #000000;
+    border: 1px solid #C8C8C8;
+    border-radius: 0px;
+    padding: 4px 12px;
+}
+
+QPushButton#btnDisposeHistory:hover {
+    background-color: #E6E6E6;
+    border: 1px solid #BFBFBF;
+}
+
+QPushButton#btnDisposeHistory:pressed {
+    background-color: #D9D9D9;
+    border: 1px solid #B3B3B3;
+}</string>
+   </property>
+   <property name="text">
+    <string>廃棄履歴管理</string>
+   </property>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>btnDisposeMoveMenu</tabstop>
+  <tabstop>btnDisposeHistory</tabstop>
+  <tabstop>btnClose</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>
