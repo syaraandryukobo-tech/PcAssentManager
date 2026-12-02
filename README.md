@@ -19,3 +19,8 @@ Python + PySide6 製の業務改善ツールです。
 移動･譲渡･予備機機能
 
 → README_Ver3.0.md
+
+### Ver4.0
+廃棄管理機能
+
+→ README_Ver4.0.md
