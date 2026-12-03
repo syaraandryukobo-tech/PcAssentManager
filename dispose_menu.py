@@ -28,7 +28,7 @@ class DisposeMenuForm(QDialog):
         self.ui.btnClose.setAutoDefault(False)
         self.ui.btnClose.setDefault(False)
 
-        # ボタンイベント
+        # 閉じるボタン
         self.ui.btnClose.clicked.connect(self.closeWindow)
 
     def openDisposeMove(self):
