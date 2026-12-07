@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>520</width>
+    <height>360</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>520</width>
+    <height>360</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>520</width>
+    <height>360</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget {
+    background-color: #FFF5F7 ;      /* 淡い赤 */
+}</string>
+  </property>
+  <widget class="QLabel" name="label_8">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>30</y>
+     <width>381</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>24</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">color: #003366;
+font-size: 24pt;
+font-weight: bold;</string>
+   </property>
+   <property name="text">
+    <string>拠点・部別リスト出力</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnClose">
+   <property name="geometry">
+    <rect>
+     <x>340</x>
+     <y>290</y>
+     <width>140</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>16</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #E0E0E0;      /* 背景より少し濃いグレー */
+    color: #000000;                 /* 黒字 */
+    border: 1px solid #B8B8B8;      /* 薄いグレーの枠線 */
+    border-radius: 0px;             /* 角丸なし */
+}
+
+QPushButton:hover {
+    background-color: #D0D0D0;      /* ホバー：少し濃いグレー */
+    color: #000000;                 /* 黒字のまま */
+}
+
+QPushButton:pressed {
+    background-color: #C0C0C0;      /* 押下：さらに濃いグレー */
+    color: #000000;                 /* 黒字のまま */
+}
+</string>
+   </property>
+   <property name="text">
+    <string>閉じる</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblCreateDate">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>120</y>
+     <width>131</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>ArrowCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 11pt;
+color: #000000;</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::NoFrame</enum>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_13">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>90</y>
+     <width>61</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 11pt;
+color: #000000;</string>
+   </property>
+   <property name="text">
+    <string>作成日：</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnBrowseFolder">
+   <property name="geometry">
+    <rect>
+     <x>370</x>
+     <y>220</y>
+     <width>100</width>
+     <height>36</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>14</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton#btnBrowseFolder {
+    background-color: #F2F2F2;
+    color: #000000;
+    border: 1px solid #C8C8C8;
+    border-radius: 0px;
+    padding: 4px 12px;
+}
+
+QPushButton#btnBrowseFolder:hover {
+    background-color: #E6E6E6;
+    border: 1px solid #BFBFBF;
+}
+
+QPushButton#btnBrowseFolder:pressed {
+    background-color: #D9D9D9;
+    border: 1px solid #B3B3B3;
+}</string>
+   </property>
+   <property name="text">
+    <string>参照</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_14">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>150</y>
+     <width>61</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 11pt;
+color: #000000;</string>
+   </property>
+   <property name="text">
+    <string>保存先：</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lblSaveFolder">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>180</y>
+     <width>411</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="cursor">
+    <cursorShape>ArrowCursor</cursorShape>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">font-size: 11pt;
+color: #000000;</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::Shape::NoFrame</enum>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btnExport">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>290</y>
+     <width>140</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Meiryo</family>
+     <pointsize>16</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    background-color: #FDECEC; /* 通常：淡い赤 */
+    color: #000000;
+    border: 1px solid #D9A3A3; /* 淡い赤の枠線 */
+    border-radius: 0px;
+}
+
+QPushButton:hover {
+    background-color: #FADADA; /* ホバー */
+    color: #000000;
+}
+
+QPushButton:pressed {
+    background-color: #F2C2C2; /* 押下 */
+    color: #000000;
+}</string>
+   </property>
+   <property name="text">
+    <string>出力</string>
+   </property>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>btnClose</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>
