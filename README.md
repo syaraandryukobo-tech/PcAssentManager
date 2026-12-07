@@ -24,3 +24,8 @@ Python + PySide6 製の業務改善ツールです。
 廃棄管理機能
 
 → README_Ver4.0.md
+
+### Ver5.0
+拠点・部別リスト出力
+
+→ README_Ver5.0.md
