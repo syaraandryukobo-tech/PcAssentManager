@@ -10,6 +10,7 @@ from pc_master_edit import PcMasterEditForm
 from pc_info import PcInfoForm
 from transfer import TransferForm
 from dispose_menu import DisposeMenuForm
+from location_report import LocationReportForm
 
 class MainMenu(QMainWindow):
     def __init__(self):
@@ -26,7 +27,7 @@ class MainMenu(QMainWindow):
         self.ui.btnSearchEdit.clicked.connect(self.openPcInfo)
         self.ui.btnTransfer.clicked.connect(self.openTransfer)
         self.ui.btnDispose.clicked.connect(self.openDisposeMenu)
-    
+        self.ui.btnLocationReport.clicked.connect(self.openLocationReport)  
 
         self.ui.btnClose.clicked.connect(self.close)
 
@@ -68,6 +69,11 @@ class MainMenu(QMainWindow):
     def openDisposeMenu(self):
         self.disposeMenuForm = DisposeMenuForm(parent=self)
         self.disposeMenuForm.show()
+        self.hide()
+
+    def openLocationReport(self):
+        self.locationReportForm = LocationReportForm(parent=self)
+        self.locationReportForm.show()
         self.hide()
 
 if __name__ == "__main__":
