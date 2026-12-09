@@ -256,6 +256,8 @@ QPushButton:pressed {
   </widget>
  </widget>
  <tabstops>
+  <tabstop>btnBrowseFolder</tabstop>
+  <tabstop>btnExport</tabstop>
   <tabstop>btnClose</tabstop>
  </tabstops>
  <resources/>

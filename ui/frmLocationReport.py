@@ -133,6 +133,8 @@ class Ui_Dialog(object):
 "    background-color: #F2C2C2; /* \u62bc\u4e0b */\n"
 "    color: #000000;\n"
 "}")
+        QWidget.setTabOrder(self.btnBrowseFolder, self.btnExport)
+        QWidget.setTabOrder(self.btnExport, self.btnClose)
 
         self.retranslateUi(Dialog)
 
