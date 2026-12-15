@@ -29,3 +29,8 @@ Python + PySide6 製の業務改善ツールです。
 拠点・部別リスト出力
 
 → README_Ver5.0.md
+
+### Ver6.0
+PC等廃棄リスト出力
+
+→ README_Ver6.0.md
