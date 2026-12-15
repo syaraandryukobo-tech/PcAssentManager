@@ -290,7 +290,7 @@ class Ui_MainWindow(object):
         self.grpOutput.setFont(font1)
         self.btnLocationReport = QPushButton(self.grpOutput)
         self.btnLocationReport.setObjectName(u"btnLocationReport")
-        self.btnLocationReport.setEnabled(True)
+        self.btnLocationReport.setEnabled(False)
         self.btnLocationReport.setGeometry(QRect(90, 50, 331, 51))
         font2 = QFont()
         font2.setFamilies([u"Meiryo"])
@@ -320,9 +320,31 @@ class Ui_MainWindow(object):
 "}")
         self.btnPcEtcDisposeReport = QPushButton(self.grpOutput)
         self.btnPcEtcDisposeReport.setObjectName(u"btnPcEtcDisposeReport")
-        self.btnPcEtcDisposeReport.setEnabled(False)
+        self.btnPcEtcDisposeReport.setEnabled(True)
         self.btnPcEtcDisposeReport.setGeometry(QRect(90, 120, 331, 51))
         self.btnPcEtcDisposeReport.setFont(font2)
+        self.btnPcEtcDisposeReport.setStyleSheet(u"QPushButton {\n"
+"    background-color: #FDECEC; /* \u901a\u5e38\uff1a\u6de1\u3044\u8d64 */\n"
+"    color: #000000;\n"
+"    border: 1px solid #D9A3A3; /* \u6de1\u3044\u8d64\u306e\u67a0\u7dda */\n"
+"    border-radius: 0px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FADADA; /* \u30db\u30d0\u30fc */\n"
+"    color: #000000;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #F2C2C2; /* \u62bc\u4e0b */\n"
+"    color: #000000;\n"
+"}\n"
+"\n"
+"QPushButton:disabled {\n"
+"    background-color: #F6F6F6;\n"
+"    color: #808080;\n"
+"    border: 1px solid #D9D9D9;\n"
+"}")
         self.btnDisposeLabel = QPushButton(self.grpOutput)
         self.btnDisposeLabel.setObjectName(u"btnDisposeLabel")
         self.btnDisposeLabel.setEnabled(False)
