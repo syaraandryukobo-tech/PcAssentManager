@@ -34,3 +34,9 @@ Python + PySide6 製の業務改善ツールです。
 PC等廃棄リスト出力
 
 → README_Ver6.0.md
+
+### Ver7.0
+廃棄パソコンラベル出力
+
+→ README_Ver7.0.md
+
