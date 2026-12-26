@@ -1,7 +1,6 @@
 from PySide6.QtWidgets import QDialog,QMessageBox,QTableWidgetItem,QAbstractItemView
 from PySide6.QtCore import Qt
 from ui.frmDisposeHistory import Ui_Dialog
-from datetime import datetime
 from date_util import convert_date
 import openpyxl
 import os
@@ -13,6 +12,7 @@ class DisposeHistoryForm(QDialog):
 
         self.ui = Ui_Dialog()
         self.ui.setupUi(self)
+        self.ui.cmbProcessType.setFocus()
         self.ui.txtEraseDate.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
 
         # ボタンのデフォルト解除

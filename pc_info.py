@@ -1,7 +1,6 @@
 from PySide6.QtWidgets import QDialog,QMessageBox,QTableWidgetItem,QAbstractItemView
 from PySide6.QtCore import Qt
 from ui.frmPcInfo import Ui_Dialog
-from datetime import datetime
 from date_util import convert_date
 import openpyxl
 import os
@@ -13,6 +12,7 @@ class PcInfoForm(QDialog):
 
         self.ui = Ui_Dialog()
         self.ui.setupUi(self)
+        self.ui.cmbLocation.setFocus()
         self.ui.lblManageNo.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
         self.ui.txtStartDate.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
 

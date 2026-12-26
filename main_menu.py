@@ -12,6 +12,7 @@ from transfer import TransferForm
 from dispose_menu import DisposeMenuForm
 from location_report import LocationReportForm
 from pc_etc_dispose_report import PcEtcDisposeReportForm
+from dispose_label import DisposeLabelForm
 
 class MainMenu(QMainWindow):
     def __init__(self):
@@ -29,7 +30,8 @@ class MainMenu(QMainWindow):
         self.ui.btnTransfer.clicked.connect(self.openTransfer)
         self.ui.btnDispose.clicked.connect(self.openDisposeMenu)
         self.ui.btnLocationReport.clicked.connect(self.openLocationReport)
-        self.ui.btnPcEtcDisposeReport.clicked.connect(self.openPcEtcDisposeReport)  
+        self.ui.btnPcEtcDisposeReport.clicked.connect(self.openPcEtcDisposeReport)
+        self.ui.btnDisposeLabel.clicked.connect(self.openDisposeLabel)
 
         self.ui.btnClose.clicked.connect(self.close)
 
@@ -81,6 +83,11 @@ class MainMenu(QMainWindow):
     def openPcEtcDisposeReport(self):
         self.pcetcdisposeReportForm = PcEtcDisposeReportForm(parent=self)
         self.pcetcdisposeReportForm.show()
+        self.hide()
+
+    def openDisposeLabel(self):
+        self.disposeLabelForm = DisposeLabelForm(parent=self)
+        self.disposeLabelForm.show()
         self.hide()
 
 if __name__ == "__main__":

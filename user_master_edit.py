@@ -10,7 +10,8 @@ class UserMasterEditForm(QDialog):
         super().__init__(parent)
 
         self.ui = Ui_Dialog()
-        self.ui.setupUi(self)  
+        self.ui.setupUi(self)
+        self.ui.cmbLocation.setFocus()
 
         self.ui.btnSearch.setAutoDefault(False)
         self.ui.btnSearch.setDefault(False)

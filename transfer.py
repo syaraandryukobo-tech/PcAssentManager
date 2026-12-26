@@ -13,6 +13,7 @@ class TransferForm(QDialog):
 
         self.ui = Ui_Dialog()
         self.ui.setupUi(self)
+        self.ui.cmbLocation.setFocus()
         self.ui.lblManageNo.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
 
         self.ui.btnSearch.setAutoDefault(False)

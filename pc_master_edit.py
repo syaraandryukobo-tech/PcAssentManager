@@ -12,6 +12,8 @@ class PcMasterEditForm(QDialog):
 
         self.ui = Ui_Dialog()
         self.ui.setupUi(self)
+        self.ui.txtYear.setFocus()
+        self.ui.txtYear.setAlignment(Qt.AlignRight)
 
         self.ui.btnSearch.setAutoDefault(False)
         self.ui.btnSearch.setDefault(False)

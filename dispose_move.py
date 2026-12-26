@@ -12,6 +12,7 @@ class DisposeMoveForm(QDialog):
 
         self.ui = Ui_Dialog()
         self.ui.setupUi(self)
+        self.ui.txtTerminalName.setFocus()
         self.ui.lblManageNo.setAlignment(Qt.AlignRight | Qt.AlignVCenter)
 
         # ボタンのデフォルト解除

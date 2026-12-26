@@ -1,9 +1,9 @@
 from PySide6.QtWidgets import QDialog, QFileDialog, QMessageBox
 from ui.frmPcEtcDisposeReport import Ui_Dialog
+from PySide6.QtCore import Qt
 from datetime import datetime
 from pathlib import Path
 from openpyxl.styles import Font, Alignment, Border, Side
-from openpyxl.utils import get_column_letter
 import openpyxl
 import os
 
@@ -32,6 +32,12 @@ class PcEtcDisposeReportForm(QDialog):
 
         # 閉じるボタン
         self.ui.btnClose.clicked.connect(self.closeWindow)
+
+    def keyPressEvent(self, event):
+        if event.key() in (Qt.Key_Return, Qt.Key_Enter):
+            event.ignore()
+            return
+        super().keyPressEvent(event)
 
     def loadInitialDate(self):
         # 初期表示
