@@ -49,7 +49,7 @@ class Ui_MainWindow(object):
         self.grpPcInfo.setFont(font1)
         self.btnNewPcRegister = QPushButton(self.grpPcInfo)
         self.btnNewPcRegister.setObjectName(u"btnNewPcRegister")
-        self.btnNewPcRegister.setEnabled(False)
+        self.btnNewPcRegister.setEnabled(True)
         self.btnNewPcRegister.setGeometry(QRect(90, 50, 331, 51))
         self.btnNewPcRegister.setFont(font1)
         self.btnNewPcRegister.setStyleSheet(u"QPushButton {\n"
@@ -76,7 +76,7 @@ class Ui_MainWindow(object):
 "}")
         self.btnTransfer = QPushButton(self.grpPcInfo)
         self.btnTransfer.setObjectName(u"btnTransfer")
-        self.btnTransfer.setEnabled(False)
+        self.btnTransfer.setEnabled(True)
         self.btnTransfer.setGeometry(QRect(90, 120, 331, 51))
         self.btnTransfer.setFont(font1)
         self.btnTransfer.setStyleSheet(u"QPushButton {\n"
@@ -109,7 +109,7 @@ class Ui_MainWindow(object):
 "}")
         self.btnDispose = QPushButton(self.grpPcInfo)
         self.btnDispose.setObjectName(u"btnDispose")
-        self.btnDispose.setEnabled(False)
+        self.btnDispose.setEnabled(True)
         self.btnDispose.setGeometry(QRect(90, 190, 331, 51))
         self.btnDispose.setFont(font1)
         self.btnDispose.setStyleSheet(u"QPushButton {\n"
@@ -142,7 +142,7 @@ class Ui_MainWindow(object):
 "}")
         self.btnSearchEdit = QPushButton(self.grpPcInfo)
         self.btnSearchEdit.setObjectName(u"btnSearchEdit")
-        self.btnSearchEdit.setEnabled(False)
+        self.btnSearchEdit.setEnabled(True)
         self.btnSearchEdit.setGeometry(QRect(90, 270, 331, 51))
         self.btnSearchEdit.setFont(font1)
         self.btnSearchEdit.setStyleSheet(u"QPushButton {\n"
@@ -173,7 +173,7 @@ class Ui_MainWindow(object):
         self.grpUserMaster.setFont(font1)
         self.btnUserMasterRegister = QPushButton(self.grpUserMaster)
         self.btnUserMasterRegister.setObjectName(u"btnUserMasterRegister")
-        self.btnUserMasterRegister.setEnabled(False)
+        self.btnUserMasterRegister.setEnabled(True)
         self.btnUserMasterRegister.setGeometry(QRect(40, 40, 201, 51))
         self.btnUserMasterRegister.setFont(font1)
         self.btnUserMasterRegister.setStyleSheet(u"QPushButton {\n"
@@ -200,7 +200,7 @@ class Ui_MainWindow(object):
 "}")
         self.btnUserMasterEdit = QPushButton(self.grpUserMaster)
         self.btnUserMasterEdit.setObjectName(u"btnUserMasterEdit")
-        self.btnUserMasterEdit.setEnabled(False)
+        self.btnUserMasterEdit.setEnabled(True)
         self.btnUserMasterEdit.setGeometry(QRect(270, 40, 201, 51))
         self.btnUserMasterEdit.setFont(font1)
         self.btnUserMasterEdit.setStyleSheet(u"QPushButton {\n"
@@ -231,7 +231,7 @@ class Ui_MainWindow(object):
         self.grpPCMaster.setFont(font1)
         self.btnPcMasterRegister = QPushButton(self.grpPCMaster)
         self.btnPcMasterRegister.setObjectName(u"btnPcMasterRegister")
-        self.btnPcMasterRegister.setEnabled(False)
+        self.btnPcMasterRegister.setEnabled(True)
         self.btnPcMasterRegister.setGeometry(QRect(40, 40, 201, 51))
         self.btnPcMasterRegister.setFont(font1)
         self.btnPcMasterRegister.setStyleSheet(u"QPushButton {\n"
@@ -259,7 +259,7 @@ class Ui_MainWindow(object):
 "")
         self.btnPcMasterEdit = QPushButton(self.grpPCMaster)
         self.btnPcMasterEdit.setObjectName(u"btnPcMasterEdit")
-        self.btnPcMasterEdit.setEnabled(False)
+        self.btnPcMasterEdit.setEnabled(True)
         self.btnPcMasterEdit.setGeometry(QRect(270, 40, 201, 51))
         self.btnPcMasterEdit.setFont(font1)
         self.btnPcMasterEdit.setStyleSheet(u"QPushButton {\n"
@@ -290,7 +290,7 @@ class Ui_MainWindow(object):
         self.grpOutput.setFont(font1)
         self.btnLocationReport = QPushButton(self.grpOutput)
         self.btnLocationReport.setObjectName(u"btnLocationReport")
-        self.btnLocationReport.setEnabled(False)
+        self.btnLocationReport.setEnabled(True)
         self.btnLocationReport.setGeometry(QRect(90, 50, 331, 51))
         font2 = QFont()
         font2.setFamilies([u"Meiryo"])
@@ -347,9 +347,31 @@ class Ui_MainWindow(object):
 "}")
         self.btnDisposeLabel = QPushButton(self.grpOutput)
         self.btnDisposeLabel.setObjectName(u"btnDisposeLabel")
-        self.btnDisposeLabel.setEnabled(False)
+        self.btnDisposeLabel.setEnabled(True)
         self.btnDisposeLabel.setGeometry(QRect(90, 190, 331, 51))
         self.btnDisposeLabel.setFont(font2)
+        self.btnDisposeLabel.setStyleSheet(u"QPushButton {\n"
+"    background-color: #FDECEC; /* \u901a\u5e38\uff1a\u6de1\u3044\u8d64 */\n"
+"    color: #000000;\n"
+"    border: 1px solid #D9A3A3; /* \u6de1\u3044\u8d64\u306e\u67a0\u7dda */\n"
+"    border-radius: 0px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #FADADA; /* \u30db\u30d0\u30fc */\n"
+"    color: #000000;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #F2C2C2; /* \u62bc\u4e0b */\n"
+"    color: #000000;\n"
+"}\n"
+"\n"
+"QPushButton:disabled {\n"
+"    background-color: #F6F6F6;\n"
+"    color: #808080;\n"
+"    border: 1px solid #D9D9D9;\n"
+"}")
         self.btnClose = QPushButton(self.centralwidget)
         self.btnClose.setObjectName(u"btnClose")
         self.btnClose.setGeometry(QRect(940, 630, 201, 51))
